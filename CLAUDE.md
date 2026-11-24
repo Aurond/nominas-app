@@ -13,6 +13,14 @@ Guárdalo tú directamente en la base de datos para que aparezca en la app (no l
 3. Ejecuta `python3 herramientas/guardar.py nominas|calendario <archivo.json>` y luego `python3 herramientas/guardar.py listar` para comprobarlo.
 4. Dile al usuario qué meses has guardado y los totales principales, y que cierre y abra la app (o vuelva a la pestaña) para verlo.
 
+### En cada nómina nueva, revisa Por cobrar
+
+Antes de terminar, mira los pendientes (`pc-*` con `estado` distinto de `cobrado`) y comprueba si la nómina los paga. Pueden venir con meses de retraso; por ejemplo, los RED de octubre de 2026 podrían llegar en enero o febrero de 2027.
+- Si la nómina lo paga, marca el pendiente como `cobrado` con `cobradoEn: "<mes año>"` de esa nómina.
+- Si no lo paga, déjalo pendiente.
+- En los dos casos, díselo al usuario.
+- La clave 212 (gratificación variable) también se usa para otras cosas: que traiga dinero no quiere decir que sea el RED pendiente. Si no está claro, pregunta.
+
 Reglas: no supongas horarios de RED ni días de baja que no estén escritos; pregunta. Si un mes ya existía, se sustituye.
 
 La red y la clave secreta de Supabase vienen del entorno de Claude Code `nominas-app` (el proxy pone la cabecera `apikey`); el script nunca ve la clave. Si da 401/403 o no conecta, la sesión no está en ese entorno.
