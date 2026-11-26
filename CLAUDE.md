@@ -5,7 +5,7 @@ El usuario usa el artefacto (abajo). También hay una app de Expo en `app/` con 
 ## Dónde están los datos: el artefacto
 
 El usuario trabaja con el **artefacto** Mis Nóminas: https://claude.ai/artifact/Qb1EMBahm4KKFzC3NM413z (fuente: el HTML publicado; léelo con la herramienta Artifact antes de cambiarlo).
-Sus datos están en la base de datos del artefacto, colección `docs` (solo la dueña o el dueño lee y escribe). Se leen y escriben con la herramienta `ArtifactData` (`url` del artefacto, `collection: "docs"`). Los ids son los mismos que en la app: `n-AAAA-MM-tipo`, `cua-AAAA-MM`, `cal-AAAA-MM`, `mes-AAAA-MM`, `pc-…`, `pcx-…` (apuntes automáticos que el usuario borró), `ajustes`.
+Sus datos están en la base de datos del artefacto, colección `docs` (solo la dueña o el dueño lee y escribe). Se leen y escriben con la herramienta `ArtifactData` (`url` del artefacto, `collection: "docs"`). Los ids son los mismos que en la app: `n-AAAA-MM-tipo`, `cua-AAAA-MM`, `cal-AAAA-MM`, `mes-AAAA-MM`, `pc-…`, `pcx-…` (apuntes automáticos que el usuario borró), `irpf-AAAA` (certificado de retenciones del Ayuntamiento: dinerarias, retenciones, especie, planPensiones, gastosDeducibles; se compara en la pestaña Anual), `ajustes`.
 La app de Expo y Supabase (`herramientas/guardar.py`) ya no son la fuente principal; no escribas ahí salvo que lo pida.
 
 ## Cuando el usuario sube una nómina o el calendario al chat
