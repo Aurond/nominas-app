@@ -1,6 +1,6 @@
 # Mis Nóminas — instrucciones para Claude
 
-App de Expo en `app/` (ver README.md). Los datos están en Supabase, tabla `nominas` (una fila por documento: `user_id`, `id`, `data` JSON).
+El usuario usa el artefacto (abajo). También hay una app de Expo en `app/` con datos en Supabase (tabla `nominas`), que ya no es la principal.
 
 ## Dónde están los datos: el artefacto
 
