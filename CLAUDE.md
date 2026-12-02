@@ -36,6 +36,7 @@ Guárdalo tú directamente en el artefacto.
    - Si esta nómina los paga, márcalos con `estado:"cobrado"` y `cobradoEn:"<mes año>"`.
    - Pueden llegar con meses de retraso: los RED de octubre de 2026 quizá lleguen en enero o febrero de 2027.
    - La clave 212 se usa para varias cosas. Si no está claro qué paga, pregunta.
+   - **Atrasos:** cuando una nómina paga de más en un código y eso cubre un pendiente de un mes anterior, apúntalo en ese pendiente como abono, igual que hace el botón de Revisar: `abonos:[{importe, nomina:"AAAA-MM", code:"212"}]`, `importeInicial` (lo que se debía al principio) e `importe` (lo que queda). Si ya no queda nada: `estado:"cobrado"`, `cobradoEn:"<mes año>"` e `importe` = `importeInicial`. Así la app descuenta ese dinero del mes de la nómina y no lo cuenta dos veces.
 
    El artefacto hace lo mismo él solo al abrirlo (desde octubre de 2026). No recrea lo que el usuario borró (`pcx-`).
 6. Dile al usuario qué has guardado, los totales y qué queda pendiente.
